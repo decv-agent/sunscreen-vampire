@@ -1,6 +1,6 @@
 from pathlib import Path
 
-line = "Vampire, this sunscreen turns sunrise from execution into a commute: SPF 5000, reapply if you start smoking."
+line = "She's a sunrise hiker. You're a vampire who combusts at sunrise. SPF 5000 sunscreen: keep the girl, survive the hike, reapply at the summit."
 
 assert 1 <= len(line) <= 199
 
